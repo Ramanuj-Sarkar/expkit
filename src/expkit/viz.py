@@ -501,6 +501,7 @@ function showTab(id) {{
 }}
 window.onload = function() {{ showTab('overview'); }};
 </script>
+<script>{plotly_js}</script>
 </head>
 <body>
 <header>
@@ -513,7 +514,6 @@ window.onload = function() {{ showTab('overview'); }};
   {panels}
 </main>
 <footer>expkit &middot; all estimates target the log-scale ATT; lift % = exp(estimate) - 1</footer>
-<script>{plotly_js}</script>
 </body>
 </html>
 """
